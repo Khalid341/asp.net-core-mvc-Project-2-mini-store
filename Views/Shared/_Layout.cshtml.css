@@ -1,0 +1,74 @@
+﻿.navbar-brand, 
+a.navbar-brand, 
+.navbar-light .navbar-brand {
+  font-weight: 700 !important;
+  color: #6f42c1 !important;
+  transition: transform 0.3s ease, color 0.3s ease !important;
+  display: inline-block !important;
+}
+
+.navbar-brand:hover, 
+a.navbar-brand:hover, 
+.navbar-light .navbar-brand:hover {
+  color: #533092 !important;
+  transform: translateY(-3px) !important;
+}
+
+.navbar-brand:hover i, 
+a.navbar-brand:hover i {
+  transform: scale(1.1) !important;
+  display: inline-block !important;
+  transition: transform 0.2s ease !important;
+}
+
+a {
+  color: #6f42c1;
+  transition: color 0.2s ease;
+}
+
+a:hover {
+  color: #533092;
+}
+
+.btn-primary {
+  color: #fff;
+  background-color: #6f42c1;
+  border-color: #643baf;
+}
+
+.btn-primary:hover {
+  background-color: #5a359c;
+  border-color: #533092;
+}
+
+.nav-pills .nav-link.active, .nav-pills .show > .nav-link {
+  color: #fff;
+  background-color: #6f42c1;
+  border-color: #643baf;
+}
+
+.border-top {
+  border-top: 1px solid #e5e5e5;
+}
+
+.border-bottom {
+  border-bottom: 1px solid #e5e5e5;
+}
+
+.box-shadow {
+  box-shadow: 0 .25rem .75rem rgba(111, 66, 193, .05); 
+}
+
+button.accept-policy {
+  font-size: 1rem;
+  line-height: inherit;
+}
+
+.footer {
+  width: 100%;
+  white-space: nowrap;
+}
+
+.text-purple {
+  color: #ff0000 !important;
+}

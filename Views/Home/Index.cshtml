@@ -1,0 +1,53 @@
+﻿@{
+    ViewData["Title"] = "Home Page";
+}
+
+<h1 class="alert text-center fw-bold" style="background-color: #f2ebfa; color: #000000; border: 1px solid #e1d2f5;">الأقسام الرئيسية للمتجر</h1>
+
+<div class="container mt-5">
+    <div class="row justify-content-center g-4">
+        @if (ViewBag.CategoriesList != null)
+        {
+            @foreach (dynamic item in ViewBag.CategoriesList)
+            {
+                <div class="col-6 col-md-4 col-lg-3">
+                    
+                    <a asp-action="Products" asp-route-id="@item.Id" class="text-decoration-none">
+                        <div class="card h-100 shadow-sm border-0 text-center p-4 category-card transition-all">
+                            <div class="mb-3 text-purple fs-1">
+                                <i class="@item.Icon"></i>
+                            </div>
+                            <h5 class="card-title text-dark fw-bold mb-0">@item.Name</h5>
+                        </div>
+                    </a>
+                </div>
+            }
+        }
+        else
+        {
+            <div class="col-12 text-center text-muted">
+                <p>لا توجد تصنيفات لعرضها حالياً.</p>
+            </div>
+        }
+    </div>
+</div>
+
+<style>
+    .text-purple {
+        color: #6f42c1 !important;
+    }
+
+    .category-card {
+        border-radius: 15px;
+        background-color: #f8f9fa;
+        transition: transform 0.2s ease, box-shadow 0.2s ease;
+    }
+    .category-card:hover {
+        transform: translateY(-5px);
+        box-shadow: 0 8px 20px rgba(111, 66, 193, 0.15) !important; 
+    }
+    
+    .category-card:hover .text-purple {
+        color: #533092 !important;
+    }
+</style>
